@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html>
+<title>Green Man Festival 2017</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="http://www.w3schools.com/lib/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic+SC">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: 'Amatic SC', cursive; font-size: 30px;}
+body, html {
+    height: 100%;
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+</style>
+<body>
+<body bgcolor="#0C484D">
+<!-- Navbar (sit on top) -->
+<div class="w3-top">
+  <ul class="w3-navbar" id="myNavbar">
+    <li class="w3-hide-medium w3-hide-large w3-opennav w3-right">
+      <a class="w3-hover-black" href="javascript:void(0);" onclick="toggleFunction()" title="Toggle Navigation Menu">
+        <i class="fa fa-bars"></i>
+      </a>
+    </li>
+    <li class="w3-left-align"><b><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Home%20Page.html">GREEN MAN 2017</a></b></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Info.html"><i class="fa fa-info"></i> ABOUT</a></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Line%20Up.html"><i class="fa fa-music"></i> LINE-UP</a></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Tickets.html"><i class="fa fa-ticket"></i> TICKETS</a></li>	
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Gallery.html"><i class="fa fa-picture-o"></i> GALLERY</a></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Contact.html"><i class="fa fa-envelope"></i> CONTACT & LOCATION</a></li>
+    <li class="w3-hide-small w3-right">
+      <a href="#" class="w3-hover-red">
+      </a>
+    </li>
+  </ul>
+
+  <!-- Navbar on small screens -->
+  <div id="navDemo" class="w3-hide w3-hide-large w3-hide-medium">
+    <ul class="w3-navbar w3-left-align w3-white">
+      <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Info.html" onclick="toggleFunction()">ABOUT</a></li>
+      <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Line%20Up.html" onclick="toggleFunction()">LINE-UP</a></li>
+	  <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Tickets.html" onclick="toggleFunction()">TICKETS</a></li>
+	  <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Gallery.html" onclick="toggleFunction()">GALLERY</a></li>
+      <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Contact.html" onclick="toggleFunction()">CONTACT & LOCATION</a></li>
+    </ul>
+  </div>
+</div>
+
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: 'Amatic SC', cursive; font-size: 30px;}
+body, html {
+    height: 100%;
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+/* Create a Parallax Effect */
+.bgimg-1, .bgimg-2, .bgimg-3 {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* First image (Logo. Full height) */
+.bgimg-1 {
+    background-image: url('https://wearecardiff.files.wordpress.com/2015/08/we_are_cardiff_green_man_sunday-80.jpg');
+    min-height: 100%;
+}
+
+/* Second image (Line-up) */
+.bgimg-2 {
+    background-image: url("https://s-media-cache-ak0.pinimg.com/originals/69/fc/89/69fc894353983f65f86445e028b18bed.jpg");
+    min-height: 400px;
+}
+
+/* Third image (Contact) */
+.bgimg-3 {
+    background-image: url("http://static.gigwise.com/gallery/107941/greenman2016day4artists09.jpg");
+    min-height: 400px;
+}
+
+.w3-wide {letter-spacing: 10px;}
+.w3-hover-opacity {cursor: pointer;}
+
+/* Turn off parallax scrolling for tablets and phones */
+@media only screen and (max-device-width: 1024px) {
+    .bgimg-1, .bgimg-2, .bgimg-3 {
+        background-attachment: scroll;
+    }
+}
+</style>
+
+<script src='//production-assets.codepen.io/assets/editor/live/console_runner-079c09a0e3b9ff743e39ee2d5637b9216b3545af0de366d4b9aad9dc87e26bfd.js'></script><script src='//production-assets.codepen.io/assets/editor/live/events_runner-73716630c22bbc8cff4bd0f07b135f00a0bdc5d14629260c3ec49e5606f98fdd.js'></script><script src='//production-assets.codepen.io/assets/editor/live/css_live_reload_init-2c0dc5167d60a5af3ee189d570b1835129687ea2a61bee3513dee3a50c115a77.js'></script><meta charset='UTF-8'><meta name="robots" content="noindex"><link rel="shortcut icon" type="image/x-icon" href="//production-assets.codepen.io/assets/favicon/favicon-8ea04875e70c4b0bb41da869e81236e54394d63638a1ef12fa558a4a835f1164.ico" /><link rel="mask-icon" type="" href="//production-assets.codepen.io/assets/favicon/logo-pin-f2d2b6d2c61838f7e76325261b7195c27224080bc099486ddd6dccb469b8e8e6.svg" color="#111" /><link rel="canonical" href="http://codepen.io/Alex1397/pen/LWBRXv?editors=0110" />
+
+<link rel='stylesheet prefetch' href='https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css'>
+<style class="cp-pen-styles">html {
+  box-sizing: border-box;
+}
+
+*, *::after, *::before {
+  box-sizing: inherit;
+}
+
+.container {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 100px;
+}
+.container::after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.ticket-tile {
+  @inlude span-columns(12);
+}
+.ticket-tile .ticket-options .option {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  width: 81.81818%;
+  padding: 0 40px;
+  margin-left: 0;
+}
+.ticket-tile .ticket-options .option::after {
+  clear: both;
+  content: "";
+  display: table;
+}
+.ticket-tile .ticket-options .option .type {
+  float: left;
+  display: block;
+  margin-right: 2.35765%;
+  width: 48.82117%;
+}
+.ticket-tile .ticket-options .option .type:last-child {
+  margin-right: 0;
+}
+.ticket-tile .ticket-options .option .price {
+  float: left;
+  display: block;
+  margin-right: 2.35765%;
+  width: 48.82117%;
+}
+.ticket-tile .ticket-options .option .price:last-child {
+  margin-right: 0;
+}
+.ticket-tile .ticket-options .track {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding-bottom: 18.18182%;
+  background-color: #305052;
+  -webkit-transform: translate3d(0, 0, 0);
+          transform: translate3d(0, 0, 0);
+}
+.ticket-tile .ticket-options .track .selector {
+  position: absolute;
+  top: 0;
+  left: 81.81818%;
+  width: 100%;
+  height: 100%;
+  -webkit-transition: left 500ms cubic-bezier(0.65, 0.05, 0.36, 1);
+  transition: left 500ms cubic-bezier(0.65, 0.05, 0.36, 1);
+}
+.ticket-tile .ticket-options .track .selector .button {
+  position: relative;
+  display: inline-block;
+  width: 18.18182%;
+  height: 100%;
+  cursor: pointer;
+  -webkit-transition: background-color 150ms linear;
+  transition: background-color 150ms linear;
+}
+.ticket-tile .ticket-options .track .selector .button.-transition {
+  -webkit-transition: background-color 500ms cubic-bezier(0.65, 0.05, 0.36, 1);
+  transition: background-color 500ms cubic-bezier(0.65, 0.05, 0.36, 1);
+}
+.ticket-tile .ticket-options .track .selector .button .bar {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background-color: #ffffff;
+  -webkit-transition: -webkit-transform 500ms cubic-bezier(0.65, 0.05, 0.36, 1);
+  transition: -webkit-transform 500ms cubic-bezier(0.65, 0.05, 0.36, 1);
+  transition: transform 500ms cubic-bezier(0.65, 0.05, 0.36, 1);
+  transition: transform 500ms cubic-bezier(0.65, 0.05, 0.36, 1), -webkit-transform 500ms cubic-bezier(0.65, 0.05, 0.36, 1);
+}
+.ticket-tile .ticket-options .track .selector .button .bar:first-child {
+  width: 25%;
+  height: 2px;
+  -webkit-transform: translate(-50%, -50%) rotate(0deg);
+          transform: translate(-50%, -50%) rotate(0deg);
+}
+.ticket-tile .ticket-options .track .selector .button .bar:last-child {
+  width: 2px;
+  height: 25%;
+  -webkit-transform: translate(-50%, -50%) rotate(0deg);
+          transform: translate(-50%, -50%) rotate(0deg);
+}
+.ticket-tile .ticket-options .track .selector .day {
+  position: absolute;
+  top: 0;
+  display: inline-block;
+  height: 100%;
+  overflow: hidden;
+  cursor: pointer;
+}
+.ticket-tile .ticket-options .track .selector .day:nth-child(2) {
+  left: 0;
+  z-index: 2;
+  width: 81.81818%;
+  padding-right: 54.54545%;
+  margin-left: 18.18182%;
+  -webkit-transition: background-color 150ms linear;
+  transition: background-color 150ms linear;
+}
+.ticket-tile .ticket-options .track .selector .day:nth-child(2) span {
+  width: 33.33333%;
+}
+.ticket-tile .ticket-options .track .selector .day:nth-child(3) {
+  left: 100%;
+  z-index: 3;
+  width: 54.54545%;
+  padding-right: 27.27273%;
+  margin-left: 45.45455%;
+  -webkit-transition: left 510ms cubic-bezier(0.39, 0.58, 0.57, 1), background-color 150ms linear;
+  transition: left 510ms cubic-bezier(0.39, 0.58, 0.57, 1), background-color 150ms linear;
+}
+.ticket-tile .ticket-options .track .selector .day:nth-child(3).-left {
+  left: 0;
+}
+.ticket-tile .ticket-options .track .selector .day:nth-child(3) span {
+  width: 50%;
+}
+.ticket-tile .ticket-options .track .selector .day:nth-child(4) {
+  left: 100%;
+  z-index: 4;
+  width: 27.27273%;
+  margin-left: 72.72727%;
+  -webkit-transition: left 600ms cubic-bezier(0.39, 0.58, 0.57, 1), background-color 150ms linear;
+  transition: left 600ms cubic-bezier(0.39, 0.58, 0.57, 1), background-color 150ms linear;
+}
+.ticket-tile .ticket-options .track .selector .day:nth-child(4).-left {
+  left: 0;
+}
+.ticket-tile .ticket-options .track .selector .day span {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+  text-align: center;
+}
+.ticket-tile .ticket-options .track .selector.-active {
+  left: 0;
+}
+.ticket-tile .ticket-options .track .selector.-active .button {
+  background-color: #558F93;
+}
+.ticket-tile .ticket-options .track .selector.-active .button .bar:first-child {
+  -webkit-transform: translate(-50%, -50%) rotate(-135deg);
+          transform: translate(-50%, -50%) rotate(-135deg);
+}
+.ticket-tile .ticket-options .track .selector.-active .button .bar:last-child {
+  -webkit-transform: translate(-50%, -50%) rotate(-135deg);
+          transform: translate(-50%, -50%) rotate(-135deg);
+}
+.ticket-tile .ticket-options .track .selector.-active .day:nth-child(3) {
+  left: 0;
+}
+.ticket-tile .ticket-options .track .selector.-active .day:nth-child(4) {
+  left: 0;
+}
+.ticket-tile .ticket-options .track.-three-day .selector .day {
+  padding-right: 0;
+}
+.ticket-tile .ticket-options .track.-three-day .selector .day span {
+  width: 100%;
+}
+.ticket-tile .ticket-options .line {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+.ticket-tile.-standard h2 {
+  text-transform: capitalize;
+}
+.ticket-tile.-standard .selector .button {
+  background-color: #558F93;
+}
+.ticket-tile.-standard .selector .day:nth-child(2) {
+  background-color: #558F93;
+}
+.ticket-tile.-standard .selector .day:nth-child(3) {
+  background-color: #558F93;
+}
+.ticket-tile.-standard .selector .day:nth-child(4) {
+  background-color: #558F93;
+}
+.ticket-tile.-standard .selector.-hover.-active .button:hover {
+  background-color: #7fb2b5;
+}
+.ticket-tile.-standard .selector.-hover .button:hover {
+  background-color: #48797c;
+}
+.ticket-tile.-standard .selector.-hover .day:nth-child(2):hover {
+  background-color: #747474;
+}
+.ticket-tile.-standard .selector.-hover .day:nth-child(3):hover {
+  background-color: #747474;
+}
+.ticket-tile.-standard .selector.-hover .day:nth-child(4):hover {
+  background-color: #747474;
+}
+.ticket-tile.-vip h2 {
+  text-transform: uppercase;
+}
+.ticket-tile.-vip .selector .button {
+  background-color: #558F93;
+}
+.ticket-tile.-vip .selector .day:nth-child(2) {
+  background-color: #558F93;
+}
+.ticket-tile.-vip .selector .day:nth-child(3) {
+  background-color: #558F93;
+}
+.ticket-tile.-vip .selector .day:nth-child(4) {
+  background-color: #558F93;
+}
+.ticket-tile.-vip .selector.-hover.-active .button:hover {
+  background-color: #7fb2b5;
+}
+.ticket-tile.-vip .selector.-hover .button:hover {
+  background-color: #48797c;
+}
+.ticket-tile.-vip .selector.-hover .day:nth-child(2):hover {
+  background-color: #747474;
+}
+.ticket-tile.-vip .selector.-hover .day:nth-child(3):hover {
+  background-color: #747474;
+}
+.ticket-tile.-vip .selector.-hover .day:nth-child(4):hover {
+  background-color: #747474;
+}
+</style></head><body>
+
+<!-- Second Parallax Image with Line-up Text -->
+<div class="bgimg-3 w3-display-container w3-opacity-min">
+  <div class="w3-display-middle">
+    <span class="w3-xxlarge w3-text-light-grey w3-wide">TICKETS</span>
+  </div>
+</div>
+
+
+<div class="container">
+	<div class="ticket-tile -standard">
+		<div class="ticket-options">
+			<div class="track -one-day">
+				<div class="option">
+					<div class="type">Standard Ticket</div>
+					<div class="price"> From £180</div>
+				</div>
+				<div class="selector -hover">
+					<div class="button">
+						<div class="bar"></div>
+						<div class="bar"></div>
+					</div>
+					<div class="day">
+						<span>Adult <strong>£180</strong></span>
+					</div>
+					<div class="day">
+						<span>Student <strong>£155</strong></span>
+					</div>
+					<div class="day">
+						<span>Teen <strong>£115</strong></span>
+					</div>
+				</div>
+			</div>
+			<div class="line"></div>
+			<div class="track -two-day">
+				<div class="option">
+					<div class="type">VIP Ticket</div>
+					<div class="price">From £220</div>
+				</div>
+				<div class="selector -hover">
+					<div class="button">
+						<div class="bar"></div>
+						<div class="bar"></div>
+					</div>
+					<div class="day">
+						<span>Adult <strong>£225</strong></span>
+					</div>
+					<div class="day">
+						<span>Student <strong>£200</strong></span>
+					</div>
+					<div class="day">
+						<span>Teen <strong>£155</strong></span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+<script src='//production-assets.codepen.io/assets/common/stopExecutionOnTimeout-b2a7b3fe212eaa732349046d8416e00a9dec26eb7fd347590fbced3ab38af52e.js'></script><script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js'></script>
+<script>$(document).ready(function () {
+	$('.selector .button').on('click', function () {
+	$(this).parent().toggleClass('-active');
+});				  
+});
+//# sourceURL=pen.js
+</script>
+
+<div class="information"><p>THE STANDARD GREEN MAN TICKET GETS YOU (AND YOUR TENT) IN FOR THE FULL DAY. DEPENDING ON YOUR AGE YOU MAY GET TO PAY LESS.</p>
+
+<p>OUR VIP TICKET GIVES YOU ACCESS TO MORE AREAS AT GREEN MAN INCLUDING FREE FOOD AND DRINKS.</p>
+
+<p><i>NOTE: THE PRICES ABOVE INC. ENTRANCE TO FESTIVAL & CAMPING. THEY DO NOT INCLUDE BOOKING FEE. DO NOT BUY FROM UNAUTHORISED AGENTS. ONLY PURCHASE TICKETS FROM AGENTS THAT APPEAR ON THIS PAGE.<p/></i></div>
+
+<style> .information {background-color: #000000;
+opacity: 0.5
+} 
+
+/* Create a Parallax Effect */
+.bgimg-1, .bgimg-2, .bgimg-3 {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Third image (Contact) */
+.bgimg-3 {
+    background-image: url("http://static.gigwise.com/gallery/107941/greenman2016day4artists09.jpg");
+    min-height: 400px;
+}
+</style>
+
+
+
+<script>
+// Change style of navbar on scroll
+window.onscroll = function() {myFunction()};
+function myFunction() {
+    var navbar = document.getElementById("myNavbar");
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        navbar.className = "w3-navbar" + " w3-card-2" + " w3-animate-top" + " w3-white";
+    } else {
+        navbar.className = navbar.className.replace(" w3-card-2 w3-animate-top w3-white", "");
+    }
+}
+
+// Used to toggle the menu on small screens when clicking on the menu button
+function toggleFunction() {
+    var x = document.getElementById("navDemo");
+    if (x.className.indexOf("w3-show") == -1) {
+        x.className += " w3-show";
+    } else {
+        x.className = x.className.replace(" w3-show", "");
+    }
+}
+</script>
+
+<!-- Footer -->
+<footer class="w3-center w3-padding-64">
+  <div class="w3-xlarge w3-section">
+    <i><a href="https://www.facebook.com/greenmanfestival/?fref=ts"><i class="fa fa-facebook-official w3-hover-text-indigo"></i></a></i>
+	<i><a href="https://twitter.com/GreenManFest"><i class="fa fa-twitter w3-hover-text-light-blue"></i></a></i>
+    <i><a href="https://www.instagram.com/greenmanfest/"><i class="fa fa-instagram w3-hover-text-purple"></i></a></i>
+	<i><a href="https://www.youtube.com/user/GreenManFestival"><i class="fa fa-youtube w3-hover-text-red"></i></a></i>
+    <i><a href="https://vimeo.com/greenmanfestival"><i class="fa fa-vimeo w3-hover-text-blue"></i></a></i>
+	<i><a href="https://open.spotify.com/user/greenmanfestival"><i class="fa fa-spotify w3-hover-text-green"></i></a></i>
+  </div>
+</footer>
+
+</body>
+</html>
+

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<title>Green Man Festival 2017</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="http://www.w3schools.com/lib/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic+SC">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: 'Amatic SC', cursive; font-size: 30px;}
+body, html {
+    height: 100%;
+    color: #ffffff;
+    line-height: 1.2;
+}
+container{position:relative
+padding: 400px}
+
+
+/* Create a Parallax Effect */
+.bgimg-1, .bgimg-2, .bgimg-3 {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* First image (Logo. Full height) */
+.bgimg-1 {
+    background-image: url('https://wearecardiff.files.wordpress.com/2015/08/we_are_cardiff_green_man_sunday-80.jpg');
+    min-height: 100%;
+}
+
+/* Second image (Line-up) */
+.bgimg-2 {
+    background-image: url("https://s-media-cache-ak0.pinimg.com/originals/69/fc/89/69fc894353983f65f86445e028b18bed.jpg");
+    min-height: 400px;
+}
+
+/* Third image (Contact) */
+.bgimg-3 {
+    background-image: url("http://static.gigwise.com/gallery/107941/greenman2016day4artists09.jpg");
+    min-height: 400px;
+}
+
+.w3-wide {letter-spacing: 10px;}
+.w3-hover-opacity {cursor: pointer;}
+
+/* Turn off parallax scrolling for tablets and phones */
+@media only screen and (max-device-width: 1024px) {
+    .bgimg-1, .bgimg-2, .bgimg-3 {
+        background-attachment: scroll;
+    }
+}
+</style>
+<body>
+<body bgcolor="#0C484D">
+<!-- Navbar (sit on top) -->
+<div class="w3-top">
+  <ul class="w3-navbar" id="myNavbar">
+    <li class="w3-hide-medium w3-hide-large w3-opennav w3-right">
+      <a class="w3-hover-black" href="javascript:void(0);" onclick="toggleFunction()" title="Toggle Navigation Menu">
+        <i class="fa fa-bars"></i>
+      </a>
+    </li>
+    <li class="w3-left-align"><b><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Home%20Page.html">GREEN MAN 2017</a></b></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Info.html"><i class="fa fa-info"></i> ABOUT</a></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Line%20Up.html"><i class="fa fa-music"></i> LINE-UP</a></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Tickets.html"><i class="fa fa-ticket"></i> TICKETS</a></li>	
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Gallery.html"><i class="fa fa-picture-o"></i> GALLERY</a></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Contact.html"><i class="fa fa-envelope"></i> CONTACT & LOCATION</a></li>
+    <li class="w3-hide-small w3-right">
+      <a href="#" class="w3-hover-red">
+      </a>
+    </li>
+  </ul>
+
+  <!-- Navbar on small screens -->
+  <div id="navDemo" class="w3-hide w3-hide-large w3-hide-medium">
+    <ul class="w3-navbar w3-left-align w3-white">
+      <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Info.html" onclick="toggleFunction()">ABOUT</a></li>
+      <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Line%20Up.html" onclick="toggleFunction()">LINE-UP</a></li>
+	  <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Tickets.html" onclick="toggleFunction()">TICKETS</a></li>
+	  <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Gallery.html" onclick="toggleFunction()">GALLERY</a></li>
+      <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Contact.html" onclick="toggleFunction()">CONTACT & LOCATION</a></li>
+    </ul>
+  </div>
+</div>
+
+
+
+<!-- Third Parallax Image with Line-up Text -->
+<div class="bgimg-3 w3-display-container w3-opacity-min">
+  <div class="w3-display-middle">
+     <span class="w3-xxlarge w3-text-white w3-wide">CONTACT & LOCATION</span>
+  </div>
+</div>
+
+<!-- Container (Contact Section) -->
+<div class="w3-content w3-container w3-padding-64" id="contact">
+  <h3 class="w3-center"><strong>DIRECTIONS</strong></h3>
+  <p class="w3-center">All Cars require a Car Park ticket, tickets cost £20 on the door, our Park and Ride service costs £5.
+
+Please choose the route to your gate: there are separate ones for Blue, Orange, Park and Ride and Live in Vehicles. While travelling please follow the temporary Green Man Festival road signs to the correct car park as you may find alternate routes blocked due to heavy traffic.
+
+Park and Ride is situated a few miles from the festival site and we will be running shuttle busses to and from the festival from 10am -1.30am on Thursday, Friday and Saturday and Sunday and from 6am - 2pm on Monday.
+
+Drop Offs - If you are dropping people off or being dropped off you must head to the Park and Ride, no drop offs will be permitted at the festival site.</p> 
+
+
+  <h3 class="w3-center"><strong>CAR PARKING</strong></h3>
+  <p class="w3-center">Please be aware that if you’re travelling to Green Man by car you need to purchase a Car Park Ticket, these can be bought in advance or for £5 more on the door.</p>
+
+<div class="container" style="float:left">Blue Car Park<br></br>
+This car park is well suited for the Family and Settlement Camping areas in particular. This is also the car park you need to head to for Accessible Camping. This car park sells out in advance and you won't be able to buy a pass to park here on the day.
+<br></br>
+Orange Car Park<br></br>
+This car park is well suited for General, Quiet and Boutique Camping. If you don’t buy a Car Park Ticket in advance you’ll be able to pay £20 cash to park here on the day.<br></br>
+
+Park and Ride<br></br>
+Is situated a few miles from the festival site and we will be running shuttle busses to and from the festival from 10am -1.30am on Thursday, Friday and Saturday and Sunday and from 6am - 2pm on Monday. Tickets are available in advance or you can pay £10 cash on the door.<br></br>
+
+Motorbikes<br></br>
+Motorbikes should use the Orange Car Park. There is no parking charge for motorbikes, mopeds or scooters but please be aware all the parking is on grass – there is no hard standing.<br></br>
+
+Bicycles<br></br>
+Please head to the Bus Gate. You can store your bicycle free of charge in the CND Lockup in the Accessible Camping area.<br></br></div>
+
+<div style="float:right">Drop-offs<br></br>
+If you’re being dropped off by car then please head to the Park and Ride, dropping off is not permitted at the festival site.<br></br>
+
+Opening Times<br></br>
+Blue Car Park opens at 10am on Monday August 14 for Settler's Pass holders and at 10am on August 17 for all other ticket holders. Orange Car Park and Park and Ride open at 10am on Thursday August 17. The car parks will remain open 24 hours throughout the festival and will close at 3pm on Monday August 21.<br></br>
+
+Re-entry<br></br>
+You are free to leave the festival site during the event and return as long as you retain your car parking ticket and wristbands for all passengers. Please note that the routes into the festival can be narrow so to avoid delays and traffic jams it is advisable not to leave or re-enter the site during busy periods.<br></br>
+
+Trolley Hire<br></br>
+There is a trolley hire service run by Mr Trolley in both car parks and at the Bus Gate. You can hire trolleys for £5 per half hour to carry your possessions to and from the campsites.<br></br></div>
+   
+  <div class="w3-row w3-padding-32 w3-section">
+    <div class="w3-col m4 w3-container">
+      <!-- Add Google Maps -->
+      <div id="googleMap" class="w3-round-large" style="width:100%;height:400px;"></div>
+    </div>
+    <div class="w3-col m8 w3-container w3-section">
+      <div class="w3-large w3-margin-bottom">
+        <i class="fa fa-map-marker fa-fw w3-hover-text-black w3-xlarge w3-margin-right"></i> Brecon Beacons, Wales<br>
+        <i class="fa fa-envelope fa-fw w3-hover-text-black w3-xlarge w3-margin-right"></i> Email: info@greenman.net<br>
+      <form action="form.asp" target="_blank">
+        <div class="w3-row-padding" style="margin:0 -16px 8px -16px">
+          <div class="w3-half">
+            <input class="w3-input w3-border" type="text" placeholder="Name" required name="Name">
+          </div>
+          <div class="w3-half">
+            <input class="w3-input w3-border" type="text" placeholder="Email" required name="Email">
+          </div>
+        </div>
+        <input class="w3-input w3-border" type="text" placeholder="Message" required name="Message">
+        <button class="w3-btn w3-black w3-right w3-padding w3-section" type="submit">
+          <i class="fa fa-paper-plane"></i> SEND MESSAGE
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Add Google Maps -->
+<script src="https://maps.googleapis.com/maps/api/js"></script>
+<script>
+<!-- Google Map Location -->
+var myCenter = new google.maps.LatLng(51.8615317, -3.1891513,13);
+
+function initialize() {
+var mapProp = {
+  center: myCenter,
+  zoom: 12,
+  scrollwheel: false,
+  draggable: false,
+  mapTypeId: google.maps.MapTypeId.ROADMAP
+  };
+
+var map = new google.maps.Map(document.getElementById("googleMap"),mapProp);
+
+var marker = new google.maps.Marker({
+  position: myCenter,
+});
+
+marker.setMap(map);
+}
+
+google.maps.event.addDomListener(window, 'load', initialize);
+
+// Change style of navbar on scroll
+window.onscroll = function() {myFunction()};
+function myFunction() {
+    var navbar = document.getElementById("myNavbar");
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        navbar.className = "w3-navbar" + " w3-card-2" + " w3-animate-top" + " w3-white";
+    } else {
+        navbar.className = navbar.className.replace(" w3-card-2 w3-animate-top w3-white", "");
+    }
+}
+
+// Used to toggle the menu on small screens when clicking on the menu button
+function toggleFunction() {
+    var x = document.getElementById("navDemo");
+    if (x.className.indexOf("w3-show") == -1) {
+        x.className += " w3-show";
+    } else {
+        x.className = x.className.replace(" w3-show", "");
+    }
+}
+</script>
+
+<!-- Footer -->
+<footer class="w3-center w3-padding-64">
+  <div class="w3-xlarge w3-section">
+    <i><a href="https://www.facebook.com/greenmanfestival/?fref=ts"><i class="fa fa-facebook-official w3-hover-text-indigo"></i></a></i>
+	<i><a href="https://twitter.com/GreenManFest"><i class="fa fa-twitter w3-hover-text-light-blue"></i></a></i>
+    <i><a href="https://www.instagram.com/greenmanfest/"><i class="fa fa-instagram w3-hover-text-purple"></i></a></i>
+	<i><a href="https://www.youtube.com/user/GreenManFestival"><i class="fa fa-youtube w3-hover-text-red"></i></a></i>
+    <i><a href="https://vimeo.com/greenmanfestival"><i class="fa fa-vimeo w3-hover-text-blue"></i></a></i>
+	<i><a href="https://open.spotify.com/user/greenmanfestival"><i class="fa fa-spotify w3-hover-text-green"></i></a></i>
+  </div>
+</footer>
+
+</body>
+</html>

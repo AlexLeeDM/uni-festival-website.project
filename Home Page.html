@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<title>Green Man Festival 2017</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="http://www.w3schools.com/lib/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic+SC">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: 'Amatic SC', cursive; font-size: 30px;}
+body, html {
+    height: 100%;
+    color: #ffffff;
+    line-height: 1.2;
+}
+   
+#heading {color: #FFFFFF;font-size:4em; position:absolute; width: 100%;
+text-align: center; z-index:1 ;padding: 0em; opacity: 0.95}
+
+.mySlides {display:none;}
+  
+</style>
+<body>
+<body bgcolor="#0C484D">
+<!-- Navbar (sit on top) -->
+<div class="w3-top">
+  <ul class="w3-navbar" id="myNavbar">
+    <li class="w3-hide-medium w3-hide-large w3-opennav w3-right">
+      <a class="w3-hover-black" href="javascript:void(0);" onclick="toggleFunction()" title="Toggle Navigation Menu">
+        <i class="fa fa-bars"></i>
+      </a>
+    </li>
+    <li class="w3-left-align"><b><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Home%20Page.html">GREEN MAN 2017</a></b></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Info.html"><i class="fa fa-info"></i> ABOUT</a></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Line%20Up.html"><i class="fa fa-music"></i> LINE-UP</a></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Tickets.html"><i class="fa fa-ticket"></i> TICKETS</a></li>	
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Gallery.html"><i class="fa fa-picture-o"></i> GALLERY</a></li>
+    <li class="w3-hide-small"><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Contact.html"><i class="fa fa-envelope"></i> CONTACT & LOCATION</a></li>
+    <li class="w3-hide-small w3-right">
+      <a href="#" class="w3-hover-red">
+      </a>
+    </li>
+  </ul>
+
+  <!-- Navbar on small screens -->
+  <div id="navDemo" class="w3-hide w3-hide-large w3-hide-medium">
+    <ul class="w3-navbar w3-left-align w3-white">
+      <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Info.html" onclick="toggleFunction()">ABOUT</a></li>
+      <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Line%20Up.html" onclick="toggleFunction()">LINE-UP</a></li>
+	  <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Tickets.html" onclick="toggleFunction()">TICKETS</a></li>
+	  <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Gallery.html" onclick="toggleFunction()">GALLERY</a></li>
+      <li><a href="file:///N:/FIRST%20YEAR/WEBED/Festival%20Website/Contact.html" onclick="toggleFunction()">CONTACT & LOCATION</a></li>
+    </ul>
+  </div>
+</div>
+
+  <div id="heading" class="mySlides"><p><span style="background-color: #013135"><strong>GREEN MAN FESTIVAL</strong><br/>17th AUGUST<br/> BRECON BEACONS</p></span></div>
+  <iframe class="mySlides" src="https://player.vimeo.com/video/152224489?background=1" width="100%" height="100%" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>  
+
+
+
+
+
+  <img class="mySlides" src="N:\FIRST YEAR\WEBED\Festival Website\Images\BON%20IVER.jpg" width="100%" height="100%">
+
+
+  <img class="mySlides" src="N:\FIRST YEAR\WEBED\Festival Website\Images\OF%20MONSTERS%20AND%20MEN.jpg" width="100%" height="100%">
+  
+  <img class="mySlides" src="N:\FIRST YEAR\WEBED\Festival Website\Images\Ticket%20Prices.jpg" width="100%" height="100%">
+
+
+
+<script>
+var slideIndex = 0;
+carousel();
+
+function carousel() {
+    var i;
+    var x = document.getElementsByClassName("mySlides");
+    for (i = 0; i < x.length; i++) {
+      x[i].style.display = "none"; 
+    }
+    slideIndex++;
+    if (slideIndex > x.length) {slideIndex = 1} 
+    x[slideIndex-1].style.display = "block"; 
+    setTimeout(carousel, 6000); 
+}
+
+// Change style of navbar on scroll
+window.onscroll = function() {myFunction()};
+function myFunction() {
+    var navbar = document.getElementById("myNavbar");
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        navbar.className = "w3-navbar" + " w3-card-2" + " w3-animate-top" + " w3-white";
+    } else {
+        navbar.className = navbar.className.replace(" w3-card-2 w3-animate-top w3-white", "");
+    }
+}
+
+// Used to toggle the menu on small screens when clicking on the menu button
+function toggleFunction() {
+    var x = document.getElementById("navDemo");
+    if (x.className.indexOf("w3-show") == -1) {
+        x.className += " w3-show";
+    } else {
+        x.className = x.className.replace(" w3-show", "");
+    }
+}
+</script>
+
+
+
+		
+<!-- Footer -->
+<footer class="w3-center w3-padding-64">
+  <div class="w3-xlarge w3-section">
+    <i><a href="https://www.facebook.com/greenmanfestival/?fref=ts"><i class="fa fa-facebook-official w3-hover-text-indigo"></i></a></i>
+	<i><a href="https://twitter.com/GreenManFest"><i class="fa fa-twitter w3-hover-text-light-blue"></i></a></i>
+    <i><a href="https://www.instagram.com/greenmanfest/"><i class="fa fa-instagram w3-hover-text-purple"></i></a></i>
+	<i><a href="https://www.youtube.com/user/GreenManFestival"><i class="fa fa-youtube w3-hover-text-red"></i></a></i>
+    <i><a href="https://vimeo.com/greenmanfestival"><i class="fa fa-vimeo w3-hover-text-blue"></i></a></i>
+	<i><a href="https://open.spotify.com/user/greenmanfestival"><i class="fa fa-spotify w3-hover-text-green"></i></a></i>
+  </div>
+</footer>
+
+</body>
+</html>
